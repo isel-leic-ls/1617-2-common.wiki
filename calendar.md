@@ -1,7 +1,7 @@
 ## Datas importantes ##
 
 * Definição dos grupos até 6 de Março.
-* Entrega da etapa até 11 de Março. 
+* Entrega da etapa 0 até 11 de Março. 
 * Entrega da etapa 1 até 1 de Abril.
 * Entrega da etapa 2 até 29 de Abril.
 * Entrega da etapa 3 até 27 de Maio.
@@ -34,7 +34,7 @@
   * Etapa 2
 
 * S9 - 1/5
-  * Apresentação da fase 2, realizada pelos grupos
+  * Apresentação da etapa 2, realizada pelos grupos
   * Apresentação de temas adicionais (protocolo HTTP, exemplos de código)
 
 * S10 - 8/5
