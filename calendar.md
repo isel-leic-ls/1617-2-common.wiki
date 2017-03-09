@@ -1,7 +1,7 @@
 ## Datas importantes ##
 
 * Definição dos grupos até 6 de Março.
-* Entrega da etapa 0 até 11 de Março. 
+* Entrega da etapa 0 até ~~11 de Março~~ 14 de Março. 
 * Entrega da etapa 1 até 1 de Abril.
 * Entrega da etapa 2 até 29 de Abril.
 * Entrega da etapa 3 até 27 de Maio.
