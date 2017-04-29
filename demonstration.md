@@ -13,9 +13,9 @@
 1. Add two classes to LS and one to MPD.
 1. List all LS classes in `application/json, with the output sent to a file. Show file contents (use a pretty formatter if possible). 
 1. List all courses, for each one of the following formats:
-* `text/plain` - output directly to the console.
-* `text/html` - output to a file and viewed with a browser
-* `application/json` - output to a file.
+  * `text/plain` - output directly to the console.
+  * `text/html` - output to a file and viewed with a browser
+  * `application/json` - output to a file.
 1. Create the programme LEIC with 6 semesters. 
 1. Add LS course to LEIC programme as mandatory in the forth semester and MPD as optional on the sixth semester.
 1. Try to add the PG course to the LEIC programme.
