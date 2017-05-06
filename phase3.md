@@ -27,8 +27,9 @@ For instance, the HTML document returned on a successful `GET` to `/courses` mus
 For instance, the document returned on a successful `GET` to `/courses/{acr}` must contain a link to `/courses`.
 
 * All the representations must include a link to the root (home) representation.
-
-Graph TBD
+https://docs.google.com/drawings/d/1gzFou1boKQL3fpCMt5nJRahDaZwu2sK4nhOME8tKmmA/edit?usp=sharing
+![Link graph](https://docs.google.com/drawings/d/1gzFou1boKQL3fpCMt5nJRahDaZwu2sK4nhOME8tKmmA/pub?w=1383&h=953)
+(Click [here](https://docs.google.com/drawings/d/1gzFou1boKQL3fpCMt5nJRahDaZwu2sK4nhOME8tKmmA/pub?w=1383&h=953) for a bigger picture)
 
 ## Delivery
 
