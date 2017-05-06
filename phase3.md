@@ -28,8 +28,8 @@ For instance, the document returned on a successful `GET` to `/courses/{acr}` mu
 
 * All the representations must include a link to the root (home) representation.
 
-![Link graph](https://docs.google.com/drawings/d/1gzFou1boKQL3fpCMt5nJRahDaZwu2sK4nhOME8tKmmA/pub?w=1383&h=953)
-(Click [here](https://docs.google.com/drawings/d/1gzFou1boKQL3fpCMt5nJRahDaZwu2sK4nhOME8tKmmA/pub?w=1383&h=953) for a bigger picture)
+![Link graph](https://docs.google.com/drawings/d/1gzFou1boKQL3fpCMt5nJRahDaZwu2sK4nhOME8tKmmA/pub?w=1215&h=895)
+(Click [here](https://docs.google.com/drawings/d/1gzFou1boKQL3fpCMt5nJRahDaZwu2sK4nhOME8tKmmA/pub?w=1215&h=895) for a bigger picture)
 
 ## Delivery
 
