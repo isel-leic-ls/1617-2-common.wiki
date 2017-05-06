@@ -8,7 +8,6 @@
 
 ## Turma pós-laboral
 
-* Primeiro turno, 3ª-feira, 20:00-21:30: Grupos 1 a 3
-* Segundo turno, 3ª-feira, 21:30-23:00: Grupos 4 a 8
-* Terceiro turno, 5ª-feira, 18:30-20:00: Grupos 9 a 13
+* Primeiro turno, 3ª-feira, 20:00-21:30: Grupos 1 a 4
+* Segundo turno, 3ª-feira, 21:30-23:00: Grupos 5 a 13
  
