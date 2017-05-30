@@ -32,7 +32,7 @@ For that, the representations for the following resources should be augmented wi
 
 Each one of these forms must, when submitted, send a POST request to the associated resource. 
 For instance:
-* The representation returned on a `GET /courses` request should contain a form with the fields `name`, `car` and `teacher`.
+* The representation returned on a `GET /courses` request should contain a form with the fields `name`, `acr` and `teacher`.
 * This form, when submitted, must send a `POST` request to `/courses` containing these three fields in the body.
 * If the `POST` request is successful, i.e. a new course was created, its response should be a `303 See Other` with the `Location` header pointing to the created course (e.g. `/courses/ls`).
 
