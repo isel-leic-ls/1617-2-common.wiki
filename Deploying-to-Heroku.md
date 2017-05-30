@@ -5,7 +5,7 @@
 1. Follow the [Getting Started with Java on Heroku](https://devcenter.heroku.com/articles/getting-started-with-java#introduction) instructions, with the following differences:
 
   * On the "Introduction" step, there is no need to install Maven 3. We will be using a Gradle based build process instead.
-  * On the "Prepare the app" step, use the [https://github.com/isel-leic-ls/1617-1-common](https://github.com/isel-leic-ls/1617-1-common.git) repository, instead of the [https://github.com/heroku/java-getting-started](https://github.com/heroku/java-getting-started).
+  * On the "Prepare the app" step, use the [https://github.com/isel-leic-ls/1617-2-common](https://github.com/isel-leic-ls/1617-2-common.git) repository, instead of the [https://github.com/heroku/java-getting-started](https://github.com/heroku/java-getting-started).
 
   * On the "Deploy the app" step, 
     * Define an explicit name when creating the application on Heroku - e.g. `heroku create s1617-1-LI41N-G00`
