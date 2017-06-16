@@ -5,7 +5,7 @@
 * 8:00-9:30 - disponível, colocar números do grupo e dos alunos
 * 9:30-11:00 - Grupo 3, 42183, 42184, 42396
 * 14:00-15:30 - disponível, colocar números do grupo e dos alunos
-* 15:30-17:00 - disponível, colocar números do grupo e dos alunos
+* 15:30-17:00 - Grupo 1, 41540, 41418, 41455
 * 17:00-18:30 - disponível, colocar números do grupo e dos alunos
 * 18:30-20:00 - Grupo 12, 42224, 42798, 42799
 
