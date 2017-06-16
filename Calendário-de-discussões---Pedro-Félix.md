@@ -7,7 +7,7 @@
 * 14:00-15:30 - disponível, colocar números do grupo e dos alunos
 * 15:30-17:00 - disponível, colocar números do grupo e dos alunos
 * 17:00-18:30 - disponível, colocar números do grupo e dos alunos
-* 18:30-20:00 - disponível, colocar números do grupo e dos alunos
+* 18:30-20:00 - Grupo 12, 42224, 42798, 42799
 
 ## Dia 27 de Junho, 3ª-feira ##
 
