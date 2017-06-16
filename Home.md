@@ -10,7 +10,7 @@
 
 [Turnos para a avaliação](turnos)
 
-[Calendário de discussões (Pedro Félix)](disc-pedro)
+[Calendário de discussões (Pedro Félix)](Calendário-de-discussões---Pedro-Félix)
 
 # Enunciados #
 
