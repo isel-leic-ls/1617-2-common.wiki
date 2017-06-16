@@ -15,5 +15,5 @@
 * 9:30-11:00 - disponível, colocar números do grupo e dos alunos
 * 14:00-15:30 - disponível, colocar números do grupo e dos alunos
 * 15:30-17:00 - disponível, colocar números do grupo e dos alunos
-* 17:00-18:30 - disponível, Grupo 14, 41510, 40677, 41375
+* 17:00-18:30 - Grupo 14, 41510, 40677, 41375
 * 18:30-20:00 - disponível, colocar números do grupo e dos alunos
