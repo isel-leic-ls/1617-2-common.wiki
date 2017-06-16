@@ -2,7 +2,7 @@
 
 ## Dia 20 de Junho, 3ª-feira ##
 
-* 8:00-9:30 - disponível, colocar números do grupo e dos alunos
+* 8:00-9:30 - Grupo 24, 41482, 42130, 41425
 * 9:30-11:00 - Grupo 3, 42183, 42184, 42396
 * 14:00-15:30 - Grupo 16, 40639, 41421, 41431
 * 15:30-17:00 - Grupo 1, 41540, 41418, 41455
