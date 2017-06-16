@@ -10,6 +10,8 @@
 
 [Turnos para a avaliação](turnos)
 
+[Calendário de discussões](disc-pedro)
+
 # Enunciados #
 
 [Phase 0](phase0)
