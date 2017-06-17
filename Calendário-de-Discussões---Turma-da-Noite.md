@@ -4,7 +4,7 @@ Colocar número de grupo
  
 ## 5ª-feira, dia 22 de Junho
  
-* 15:30-17:00 - 
+* 15:30-17:00 - Grupo 6
 * 17:00-18:30 –
 * 18:30-20:00 – Grupo 4
 * 20:00-21:30 –
