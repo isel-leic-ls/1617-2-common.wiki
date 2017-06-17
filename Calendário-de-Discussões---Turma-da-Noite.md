@@ -1,0 +1,20 @@
+# Calendário de discussões - turma da noite
+ 
+Colocar número de grupo
+ 
+## 5ª-feira, dia 22 de Junho
+ 
+* 15:30-17:00 - 
+* 17:00-18:30 –
+* 18:30-20:00 – Grupo 4
+* 20:00-21:30 –
+* 21:30-23:00 –
+
+ 
+## 5ª-feira, dia 29 de Junho
+ 
+* 15:30-17:00 -
+* 17:00-18:30 - 
+* 18:30-20:00 - Grupo 3
+* 20:00-21:30 – 
+ 
