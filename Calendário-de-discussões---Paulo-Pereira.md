@@ -1,1 +1,16 @@
 # Calendário de discussões - Paulo Pereira #
+
+## Dia 28 de Junho, quarta-feira ##
+
+* 10:30-12:00 - 
+* 13:00-14:30 - 
+* 14:30-16:00 - 
+* 16:00-17:30 - 
+* 17:30-19:00 - 
+
+## Dia 30 de Junho, sexta-feira ##
+
+* 10:30-12:00 - 
+* 13:00-14:30 - 
+* 14:30-16:00 - 
+* 16:00-17:30 - 
