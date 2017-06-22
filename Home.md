@@ -12,6 +12,8 @@
 
 [Calendário de discussões (Pedro Félix)](Calendário-de-discussões---Pedro-Félix)
 
+[Calendário de discussões (Paulo Pereira)](Calendário-de-discussões---Paulo-Pereira)
+
 # Enunciados #
 
 [Phase 0](phase0)
