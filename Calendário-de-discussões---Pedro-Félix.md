@@ -17,3 +17,9 @@
 * 15:30-17:00 - Grupo 15,40546,40591, 40688 
 * 17:00-18:30 - Grupo 14, 41510, 40677, 41375
 * 18:30-20:00 - Grupo 2, 42121, 42200, 42400
+
+## Dia 4 de Julho, 3ª-feira ##
+
+* 8:00-9:30 - disponível, colocar número de grupo e dos alunos
+* 9:30-11:00 - disponível, colocar número de grupo e dos alunos
+* 11:00-12:00 - disponível, colocar número de grupo e dos alunos
