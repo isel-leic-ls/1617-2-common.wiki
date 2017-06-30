@@ -22,4 +22,4 @@
 
 * 8:00-9:30 - Grupo 9, 41501, 41447, 41555
 * 14:00-15:30 - Grupo 1, 41418,41540,41455
-* 17:00-18:30 - disponível, colocar número de grupo e dos alunos
+* 17:00-18:30 - Grupo 22
