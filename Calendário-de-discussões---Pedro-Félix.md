@@ -21,6 +21,5 @@
 ## Dia 4 de Julho, 3ª-feira ##
 
 * 8:00-9:30 - Grupo 9, 41501, 41447, 41555
-* 9:30-11:00 - disponível, colocar número de grupo e dos alunos
-* 11:00-12:30 - disponível, colocar número de grupo e dos alunos
 * 14:00-15:30 - Grupo 1, 41418,41540,41455
+* 17:00-18:30 - disponível, colocar número de grupo e dos alunos
